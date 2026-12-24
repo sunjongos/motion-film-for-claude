@@ -1,0 +1,8 @@
+playwright>=1.40.0
+numpy>=1.24.0
+scipy>=1.10.0
+pillow>=10.0.0
+# optional — smart-router routes
+# librosa>=0.10        R4 beat-grid cross-check (beats_xcheck.py)
+# manim>=0.18          R2 math animation (Windows/macOS: pip; Linux needs libpango1.0-dev)
+# Node 18+             R3 pixelfx sheets, R7 Rapier physics bake (fetched on first use)
